@@ -1,0 +1,14 @@
+C:\Loginware\BankAccountManagment\ConsoleApp1\bin\Release\net10.0\ConsoleApp1.exe
+C:\Loginware\BankAccountManagment\ConsoleApp1\bin\Release\net10.0\ConsoleApp1.deps.json
+C:\Loginware\BankAccountManagment\ConsoleApp1\bin\Release\net10.0\ConsoleApp1.runtimeconfig.json
+C:\Loginware\BankAccountManagment\ConsoleApp1\bin\Release\net10.0\ConsoleApp1.dll
+C:\Loginware\BankAccountManagment\ConsoleApp1\bin\Release\net10.0\ConsoleApp1.pdb
+C:\Loginware\BankAccountManagment\ConsoleApp1\obj\Release\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Loginware\BankAccountManagment\ConsoleApp1\obj\Release\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Loginware\BankAccountManagment\ConsoleApp1\obj\Release\net10.0\ConsoleApp1.AssemblyInfo.cs
+C:\Loginware\BankAccountManagment\ConsoleApp1\obj\Release\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Loginware\BankAccountManagment\ConsoleApp1\obj\Release\net10.0\ConsoleApp1.dll
+C:\Loginware\BankAccountManagment\ConsoleApp1\obj\Release\net10.0\refint\ConsoleApp1.dll
+C:\Loginware\BankAccountManagment\ConsoleApp1\obj\Release\net10.0\ConsoleApp1.pdb
+C:\Loginware\BankAccountManagment\ConsoleApp1\obj\Release\net10.0\ConsoleApp1.genruntimeconfig.cache
+C:\Loginware\BankAccountManagment\ConsoleApp1\obj\Release\net10.0\ref\ConsoleApp1.dll
